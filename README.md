@@ -1,5 +1,4 @@
-````md
-# Mini-Expression-Compiler
+## Mini-Expression-Compiler
 
 A mini expression compiler built in Java that tokenizes, parses, builds and displays a binary tree, and evaluates any basic arithmetic expression.
 
